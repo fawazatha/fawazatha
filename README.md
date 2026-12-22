@@ -1,15 +1,12 @@
-<div align="center">
-  <img src="https://github.com/fawazatha/fawazatha/blob/main/background.jpg" alt="image" width="1000"/>
-</div>
+### Hi, I'm Fawwaz
 
-<p align="center">
-  Passionate about Machine Learning, with a deep dive into the world of <strong>Computer Vision and Natural Language Processing</strong> 👁️
-</p>
+I work at [Supertype](https://github.com/supertypeai), and I make small software at [Lindenne](https://github.com/lindenne), an independent studio.
 
----
+I like taking a product the whole way, from the idea and the design to the code. I started in machine learning, with computer vision and language. Now I mostly build web apps and AI agents.
 
-* [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="20"/>](https://www.linkedin.com/in/fawwaz-atha-rohmatullah-6ab2b2262/)
-* [<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" height="20"/>](https://www.kaggle.com/clayton21)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="stack-dark.svg">
+  <img src="stack-light.svg" height="36" alt="TypeScript, React, Next.js, Python, FastAPI, Go, PostgreSQL">
+</picture>
 
----
-
+[LinkedIn](https://www.linkedin.com/in/fawwaz-atha-rohmatullah-6ab2b2262/)
